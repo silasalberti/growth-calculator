@@ -17,7 +17,7 @@ function formatNumber(number) {
   if (Math.abs(number) > 1000000000) {
     return "$" + (number / 1000000000).toString() + "B";
   } else if (Math.abs(number) > 1000000) {
-    return "$" + (Math.abs(number) / 1000000).toString() + "M";
+    return "$" + (number / 1000000).toString() + "M";
   } else if (Math.abs(number) > 1000) {
     return "$" + (number / 1000).toString() + "K";
   } else {
